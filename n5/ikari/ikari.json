@@ -1,5 +1,5 @@
 {
-  "version": "7.26329.480",
+  "version": "7.26351.309",
   "units": [
     {
       "id": 160,
@@ -1039,23 +1039,24 @@
       "name": "AL FASID Regiment",
       "profileGroups": [
         {
-          "notes": null,
+          "id": 1,
+          "category": 4,
           "isc": "Al Fasid Regiment",
+          "notes": null,
           "profiles": [
             {
+              "id": 1,
+              "arm": 5,
+              "ava": 1,
+              "bs": 13,
               "bts": 6,
               "cc": 17,
-              "move": [
-                10,
-                10
+              "chars": [
+                1,
+                3,
+                5,
+                21
               ],
-              "notes": null,
-              "includes": [],
-              "type": 3,
-              "ava": 1,
-              "str": false,
-              "bs": 13,
-              "s": 5,
               "equip": [
                 {
                   "q": 1,
@@ -1066,20 +1067,21 @@
                   "order": 1
                 }
               ],
-              "w": 2,
-              "ph": 14,
-              "name": "AL FASID Regiment",
               "logo": "https://assets.corvusbelli.net/army/img/logo/units/al-fasid-regiment-1-1.svg",
-              "id": 1,
-              "arm": 5,
               "weapons": [],
-              "chars": [
-                1,
-                3,
-                5,
-                21
+              "includes": [],
+              "move": [
+                10,
+                10
               ],
+              "ph": 14,
+              "s": 5,
+              "str": false,
+              "type": 3,
+              "w": 2,
               "wip": 14,
+              "name": "AL FASID Regiment",
+              "notes": null,
               "skills": [
                 {
                   "q": 1,
@@ -1105,12 +1107,11 @@
           ],
           "options": [
             {
-              "includes": [],
-              "minis": 1,
-              "points": 50,
-              "equip": [],
-              "name": "FASID",
+              "id": 1,
+              "chars": [],
               "disabled": false,
+              "equip": [],
+              "minis": 1,
               "orders": [
                 {
                   "type": "REGULAR",
@@ -1118,7 +1119,9 @@
                   "total": 1
                 }
               ],
-              "id": 1,
+              "includes": [],
+              "points": 50,
+              "swc": "1.5",
               "weapons": [
                 {
                   "id": 2,
@@ -1148,13 +1151,12 @@
                   "order": 6
                 }
               ],
-              "chars": [],
-              "swc": "1.5",
+              "name": "FASID",
               "skills": [
                 {
                   "q": 1,
                   "extra": [
-                    305
+                    337
                   ],
                   "id": 201,
                   "order": 1
@@ -1163,12 +1165,11 @@
               "peripheral": []
             },
             {
-              "includes": [],
-              "minis": 1,
-              "points": 44,
-              "equip": [],
-              "name": "FASID",
+              "id": 2,
+              "chars": [],
               "disabled": false,
+              "equip": [],
+              "minis": 1,
               "orders": [
                 {
                   "type": "REGULAR",
@@ -1176,25 +1177,23 @@
                   "total": 1
                 }
               ],
-              "id": 2,
+              "includes": [],
+              "points": 44,
+              "swc": "1.5",
               "weapons": [
                 {
-                  "extra": null,
                   "id": 89,
                   "order": 1
                 },
                 {
-                  "extra": null,
                   "id": 77,
                   "order": 2
                 },
                 {
-                  "extra": null,
                   "id": 196,
                   "order": 3
                 },
                 {
-                  "extra": null,
                   "id": 107,
                   "order": 4
                 },
@@ -1206,8 +1205,7 @@
                   "order": 5
                 }
               ],
-              "chars": [],
-              "swc": "1.5",
+              "name": "FASID",
               "skills": [
                 {
                   "q": 1,
@@ -1220,9 +1218,7 @@
               ],
               "peripheral": []
             }
-          ],
-          "id": 1,
-          "category": 4
+          ]
         }
       ],
       "options": [],
@@ -1267,6 +1263,7 @@
         ]
       },
       "factions": [
+        401,
         404,
         904,
         908
@@ -5488,7 +5485,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             },
@@ -5543,7 +5540,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             },
@@ -5598,7 +5595,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             },
@@ -5657,7 +5654,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             }
@@ -11207,7 +11204,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             },
@@ -11259,7 +11256,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             },
@@ -11315,7 +11312,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             }
@@ -14194,7 +14191,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             },
@@ -14249,7 +14246,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             },
@@ -14304,7 +14301,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             },
@@ -14363,7 +14360,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 72
+                  "id": 109
                 }
               ]
             }
@@ -17746,7 +17743,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 73
+                  "id": 110
                 }
               ]
             },
@@ -17810,7 +17807,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 73,
+                  "id": 110,
                   "q": 2
                 }
               ]
@@ -23698,7 +23695,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 74
+                  "id": 111
                 }
               ]
             }
@@ -24452,17 +24449,17 @@
   "filters": {
     "peripheral": [
       {
-        "id": 74,
+        "id": 111,
         "name": "BÂTARD",
         "mercs": true
       },
       {
-        "id": 73,
+        "id": 110,
         "name": "JACKBOT",
         "mercs": true
       },
       {
-        "id": 72,
+        "id": 109,
         "name": "TURTLEMEK"
       }
     ],
@@ -26125,8 +26122,7 @@
       {
         "id": 337,
         "name": "SR-2",
-        "type": "TEXT",
-        "specops": true
+        "type": "TEXT"
       },
       {
         "id": 40,

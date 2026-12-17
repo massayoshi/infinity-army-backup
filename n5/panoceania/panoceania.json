@@ -1,5 +1,5 @@
 {
-  "version": "7.26329.478",
+  "version": "7.26351.308",
   "units": [
     {
       "id": 4,
@@ -1282,7 +1282,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 227
+                  "id": 47
                 }
               ]
             },
@@ -1335,7 +1335,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 227
+                  "id": 47
                 }
               ]
             }
@@ -8626,7 +8626,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 227
+                  "id": 47
                 }
               ]
             },
@@ -8696,7 +8696,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 227
+                  "id": 47
                 }
               ]
             }
@@ -10645,217 +10645,6 @@
       ]
     },
     {
-      "id": 1942,
-      "idArmy": 1942,
-      "canonical": 101,
-      "isc": "Shadowcrow Operator",
-      "iscAbbr": null,
-      "name": "SHADOWCROW Operator",
-      "profileGroups": [
-        {
-          "id": 1,
-          "category": 4,
-          "isc": "Shadowcrow Operator",
-          "notes": null,
-          "profiles": [
-            {
-              "id": 1,
-              "arm": 3,
-              "ava": 1,
-              "bs": 13,
-              "bts": 6,
-              "cc": 17,
-              "chars": [
-                1,
-                3,
-                5,
-                21
-              ],
-              "equip": [],
-              "logo": "https://assets.corvusbelli.net/army/img/logo/units/shadowcrow-operator-1-1.svg",
-              "weapons": [],
-              "includes": [],
-              "move": [
-                15,
-                5
-              ],
-              "ph": 12,
-              "s": 2,
-              "str": false,
-              "type": 3,
-              "w": 1,
-              "wip": 13,
-              "name": "SHADOWCROW Operator",
-              "notes": null,
-              "skills": [
-                {
-                  "q": 1,
-                  "extra": [
-                    308
-                  ],
-                  "id": 201,
-                  "order": 1
-                },
-                {
-                  "q": 1,
-                  "extra": [
-                    30
-                  ],
-                  "id": 162,
-                  "order": 2
-                },
-                {
-                  "q": 1,
-                  "extra": [
-                    6
-                  ],
-                  "id": 28,
-                  "order": 3
-                },
-                {
-                  "q": 1,
-                  "id": 189,
-                  "order": 4
-                },
-                {
-                  "q": 1,
-                  "id": 164,
-                  "order": 5
-                },
-                {
-                  "q": 1,
-                  "id": 86,
-                  "order": 6
-                },
-                {
-                  "q": 1,
-                  "extra": [
-                    304
-                  ],
-                  "id": 74,
-                  "order": 7
-                }
-              ],
-              "peripheral": []
-            }
-          ],
-          "options": [
-            {
-              "id": 2,
-              "chars": [],
-              "disabled": false,
-              "equip": [],
-              "minis": 1,
-              "orders": [
-                {
-                  "type": "REGULAR",
-                  "list": 1,
-                  "total": 1
-                }
-              ],
-              "includes": [],
-              "points": 31,
-              "swc": "0",
-              "weapons": [
-                {
-                  "id": 25,
-                  "order": 1
-                },
-                {
-                  "id": 96,
-                  "order": 2
-                },
-                {
-                  "id": 17,
-                  "order": 3
-                },
-                {
-                  "extra": [
-                    303
-                  ],
-                  "id": 70,
-                  "order": 4
-                },
-                {
-                  "id": 5,
-                  "order": 5
-                }
-              ],
-              "name": "SHADOWCROW",
-              "skills": [
-                {
-                  "q": 1,
-                  "id": 33,
-                  "order": 1
-                },
-                {
-                  "q": 1,
-                  "extra": [
-                    52
-                  ],
-                  "id": 35,
-                  "order": 2
-                }
-              ],
-              "peripheral": []
-            }
-          ]
-        }
-      ],
-      "options": [],
-      "slug": "shadowcrow-operator",
-      "filters": {
-        "categories": [
-          4
-        ],
-        "skills": [
-          28,
-          33,
-          35,
-          74,
-          86,
-          162,
-          164,
-          189,
-          201
-        ],
-        "equip": [],
-        "chars": [
-          1,
-          3,
-          5,
-          21
-        ],
-        "types": [
-          3
-        ],
-        "weapons": [
-          5,
-          17,
-          25,
-          70,
-          96
-        ],
-        "ammunition": [
-          2,
-          8,
-          13,
-          14
-        ]
-      },
-      "factions": [
-        101,
-        201,
-        301,
-        401,
-        501,
-        605,
-        701,
-        1001,
-        1101
-      ]
-    },
-    {
       "id": 9,
       "idArmy": 9,
       "canonical": 101,
@@ -11271,6 +11060,217 @@
       "factions": [
         101,
         104
+      ]
+    },
+    {
+      "id": 1942,
+      "idArmy": 1942,
+      "canonical": 101,
+      "isc": "Shadowcrow Operator",
+      "iscAbbr": null,
+      "name": "SHADOWCROW Operator",
+      "profileGroups": [
+        {
+          "id": 1,
+          "category": 4,
+          "isc": "Shadowcrow Operator",
+          "notes": null,
+          "profiles": [
+            {
+              "id": 1,
+              "arm": 3,
+              "ava": 1,
+              "bs": 13,
+              "bts": 6,
+              "cc": 17,
+              "chars": [
+                1,
+                3,
+                5,
+                21
+              ],
+              "equip": [],
+              "logo": "https://assets.corvusbelli.net/army/img/logo/units/shadowcrow-operator-1-1.svg",
+              "weapons": [],
+              "includes": [],
+              "move": [
+                15,
+                5
+              ],
+              "ph": 12,
+              "s": 2,
+              "str": false,
+              "type": 3,
+              "w": 1,
+              "wip": 13,
+              "name": "SHADOWCROW Operator",
+              "notes": null,
+              "skills": [
+                {
+                  "q": 1,
+                  "extra": [
+                    308
+                  ],
+                  "id": 201,
+                  "order": 1
+                },
+                {
+                  "q": 1,
+                  "extra": [
+                    30
+                  ],
+                  "id": 162,
+                  "order": 2
+                },
+                {
+                  "q": 1,
+                  "extra": [
+                    6
+                  ],
+                  "id": 28,
+                  "order": 3
+                },
+                {
+                  "q": 1,
+                  "id": 189,
+                  "order": 4
+                },
+                {
+                  "q": 1,
+                  "id": 164,
+                  "order": 5
+                },
+                {
+                  "q": 1,
+                  "id": 86,
+                  "order": 6
+                },
+                {
+                  "q": 1,
+                  "extra": [
+                    304
+                  ],
+                  "id": 74,
+                  "order": 7
+                }
+              ],
+              "peripheral": []
+            }
+          ],
+          "options": [
+            {
+              "id": 2,
+              "chars": [],
+              "disabled": false,
+              "equip": [],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 31,
+              "swc": "0",
+              "weapons": [
+                {
+                  "id": 25,
+                  "order": 1
+                },
+                {
+                  "id": 96,
+                  "order": 2
+                },
+                {
+                  "id": 17,
+                  "order": 3
+                },
+                {
+                  "extra": [
+                    303
+                  ],
+                  "id": 70,
+                  "order": 4
+                },
+                {
+                  "id": 5,
+                  "order": 5
+                }
+              ],
+              "name": "SHADOWCROW",
+              "skills": [
+                {
+                  "q": 1,
+                  "id": 33,
+                  "order": 1
+                },
+                {
+                  "q": 1,
+                  "extra": [
+                    52
+                  ],
+                  "id": 35,
+                  "order": 2
+                }
+              ],
+              "peripheral": []
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "slug": "shadowcrow-operator",
+      "filters": {
+        "categories": [
+          4
+        ],
+        "skills": [
+          28,
+          33,
+          35,
+          74,
+          86,
+          162,
+          164,
+          189,
+          201
+        ],
+        "equip": [],
+        "chars": [
+          1,
+          3,
+          5,
+          21
+        ],
+        "types": [
+          3
+        ],
+        "weapons": [
+          5,
+          17,
+          25,
+          70,
+          96
+        ],
+        "ammunition": [
+          2,
+          8,
+          13,
+          14
+        ]
+      },
+      "factions": [
+        101,
+        201,
+        301,
+        401,
+        501,
+        605,
+        701,
+        1001,
+        1101
       ]
     },
     {
@@ -11817,7 +11817,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 227
+                  "id": 47
                 }
               ]
             },
@@ -11879,7 +11879,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 227
+                  "id": 47
                 }
               ]
             },
@@ -11940,7 +11940,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 227
+                  "id": 47
                 }
               ]
             }
@@ -14250,7 +14250,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 228
+                  "id": 48
                 }
               ]
             },
@@ -14294,7 +14294,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 229
+                  "id": 49
                 }
               ]
             },
@@ -14338,7 +14338,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 230
+                  "id": 50
                 }
               ]
             },
@@ -14391,7 +14391,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 231
+                  "id": 51
                 }
               ]
             },
@@ -14445,7 +14445,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 232
+                  "id": 52
                 }
               ]
             },
@@ -14504,10 +14504,10 @@
               ],
               "peripheral": [
                 {
-                  "id": 228
+                  "id": 48
                 },
                 {
-                  "id": 232
+                  "id": 52
                 }
               ]
             },
@@ -14566,10 +14566,10 @@
               ],
               "peripheral": [
                 {
-                  "id": 230
+                  "id": 50
                 },
                 {
-                  "id": 232
+                  "id": 52
                 }
               ]
             },
@@ -14635,7 +14635,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 232
+                  "id": 52
                 }
               ]
             }
@@ -16583,7 +16583,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 233
+                  "id": 53
                 }
               ]
             },
@@ -16708,7 +16708,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 233
+                  "id": 53
                 }
               ]
             },
@@ -18146,7 +18146,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 234
+                  "id": 54
                 }
               ]
             },
@@ -18193,7 +18193,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 235
+                  "id": 55
                 }
               ]
             },
@@ -18295,7 +18295,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 234
+                  "id": 54
                 }
               ]
             }
@@ -21794,7 +21794,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 236
+                  "id": 56
                 }
               ]
             },
@@ -21849,7 +21849,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 236
+                  "id": 56
                 }
               ]
             },
@@ -21904,7 +21904,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 236
+                  "id": 56
                 }
               ]
             },
@@ -21963,7 +21963,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 236
+                  "id": 56
                 }
               ]
             }
@@ -25346,7 +25346,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 237
+                  "id": 57
                 }
               ]
             },
@@ -25410,7 +25410,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 237,
+                  "id": 57,
                   "q": 2
                 }
               ]
@@ -26879,7 +26879,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 236
+                  "id": 56
                 }
               ]
             },
@@ -26931,7 +26931,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 236
+                  "id": 56
                 }
               ]
             },
@@ -26987,7 +26987,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 236
+                  "id": 56
                 }
               ]
             }
@@ -32655,7 +32655,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 238
+                  "id": 58
                 }
               ]
             }
@@ -33409,53 +33409,53 @@
   "filters": {
     "peripheral": [
       {
-        "id": 234,
+        "id": 54,
         "name": "AUXBOT_3"
       },
       {
-        "id": 235,
+        "id": 55,
         "name": "AUXBOT_3B"
       },
       {
-        "id": 238,
+        "id": 58,
         "name": "BÂTARD",
         "mercs": true
       },
       {
-        "id": 227,
+        "id": 47,
         "name": "CRABBOT"
       },
       {
-        "id": 228,
+        "id": 48,
         "name": "DRUMBOT_1"
       },
       {
-        "id": 229,
+        "id": 49,
         "name": "DRUMBOT_2"
       },
       {
-        "id": 230,
+        "id": 50,
         "name": "DRUMBOT_3"
       },
       {
-        "id": 231,
+        "id": 51,
         "name": "DRUMBOT_4"
       },
       {
-        "id": 232,
+        "id": 52,
         "name": "DRUMBOT_5"
       },
       {
-        "id": 237,
+        "id": 57,
         "name": "JACKBOT",
         "mercs": true
       },
       {
-        "id": 233,
+        "id": 53,
         "name": "MINIMUS"
       },
       {
-        "id": 236,
+        "id": 56,
         "name": "TURTLEMEK",
         "mercs": true
       }
@@ -35938,22 +35938,6 @@
       "category": 10
     },
     {
-      "id": 1942,
-      "isc": "Shadowcrow Operator",
-      "idArmy": 1942,
-      "name": "SHADOWCROW Operator",
-      "slug": "shadowcrow-operator",
-      "logo": "https://assets.corvusbelli.net/army/img/logo/units/shadowcrow-operator-1-1.svg",
-      "type": 3,
-      "chars": [
-        1,
-        3,
-        5,
-        21
-      ],
-      "category": 4
-    },
-    {
       "id": 9,
       "isc": "Swiss Guard",
       "idArmy": 9,
@@ -35968,6 +35952,22 @@
         21
       ],
       "category": 6
+    },
+    {
+      "id": 1942,
+      "isc": "Shadowcrow Operator",
+      "idArmy": 1942,
+      "name": "SHADOWCROW Operator",
+      "slug": "shadowcrow-operator",
+      "logo": "https://assets.corvusbelli.net/army/img/logo/units/shadowcrow-operator-1-1.svg",
+      "type": 3,
+      "chars": [
+        1,
+        3,
+        5,
+        21
+      ],
+      "category": 4
     },
     {
       "id": 13,

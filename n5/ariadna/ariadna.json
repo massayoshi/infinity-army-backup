@@ -1,5 +1,5 @@
 {
-  "version": "7.26329.479",
+  "version": "7.26351.308",
   "units": [
     {
       "id": 1461,
@@ -3758,7 +3758,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 4,
+                  "id": 160,
                   "q": 3
                 }
               ]
@@ -6523,7 +6523,13 @@
               "disabled": false,
               "equip": [],
               "minis": 1,
-              "orders": [],
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
               "includes": [],
               "points": 28,
               "swc": "0",
@@ -6846,7 +6852,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 5
+                  "id": 161
                 }
               ]
             },
@@ -6902,7 +6908,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 5
+                  "id": 161
                 }
               ]
             }
@@ -10320,7 +10326,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 6
+                  "id": 162
                 }
               ]
             },
@@ -19446,7 +19452,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 7
+                  "id": 163
                 }
               ]
             },
@@ -19501,7 +19507,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 7
+                  "id": 163
                 }
               ]
             },
@@ -19556,7 +19562,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 7
+                  "id": 163
                 }
               ]
             },
@@ -19615,7 +19621,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 7
+                  "id": 163
                 }
               ]
             }
@@ -22998,7 +23004,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 8
+                  "id": 164
                 }
               ]
             },
@@ -23062,7 +23068,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 8,
+                  "id": 164,
                   "q": 2
                 }
               ]
@@ -24531,7 +24537,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 7
+                  "id": 163
                 }
               ]
             },
@@ -24583,7 +24589,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 7
+                  "id": 163
                 }
               ]
             },
@@ -24639,7 +24645,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 7
+                  "id": 163
                 }
               ]
             }
@@ -30307,7 +30313,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 9
+                  "id": 165
                 }
               ]
             }
@@ -30873,29 +30879,29 @@
   "filters": {
     "peripheral": [
       {
-        "id": 4,
+        "id": 160,
         "name": "ANTIPODE"
       },
       {
-        "id": 9,
+        "id": 165,
         "name": "BÂTARD",
         "mercs": true
       },
       {
-        "id": 8,
+        "id": 164,
         "name": "JACKBOT",
         "mercs": true
       },
       {
-        "id": 6,
+        "id": 162,
         "name": "K-9 ANTIPODE"
       },
       {
-        "id": 5,
+        "id": 161,
         "name": "RB-235 SAMODELKIN"
       },
       {
-        "id": 7,
+        "id": 163,
         "name": "TURTLEMEK",
         "mercs": true
       }

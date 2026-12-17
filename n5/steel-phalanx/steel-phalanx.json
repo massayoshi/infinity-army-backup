@@ -1,5 +1,5 @@
 {
-  "version": "7.26329.480",
+  "version": "7.26351.309",
   "units": [
     {
       "id": 593,
@@ -3659,7 +3659,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 1
+                  "id": 126
                 }
               ]
             },
@@ -3728,7 +3728,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 1
+                  "id": 126
                 }
               ]
             },
@@ -4635,504 +4635,6 @@
       ]
     },
     {
-      "id": 600,
-      "idArmy": 20,
-      "canonical": 701,
-      "isc": "Thorakitai",
-      "iscAbbr": null,
-      "name": "THORAKITAI",
-      "profileGroups": [
-        {
-          "notes": null,
-          "isc": "Thorakitai",
-          "profiles": [
-            {
-              "bts": 0,
-              "cc": 16,
-              "move": [
-                10,
-                10
-              ],
-              "notes": null,
-              "includes": [],
-              "type": 2,
-              "ava": 6,
-              "str": false,
-              "bs": 12,
-              "s": 2,
-              "equip": [],
-              "w": 1,
-              "ph": 11,
-              "name": "THORAKITAI",
-              "logo": "https://assets.corvusbelli.net/army/img/logo/units/thorakitai-1-1.svg",
-              "id": 1,
-              "arm": 3,
-              "weapons": [],
-              "chars": [
-                3,
-                5,
-                20
-              ],
-              "wip": 13,
-              "skills": [],
-              "peripheral": []
-            }
-          ],
-          "options": [
-            {
-              "includes": [],
-              "minis": 1,
-              "points": 12,
-              "equip": [],
-              "name": "THORAKITES",
-              "disabled": false,
-              "orders": [
-                {
-                  "type": "REGULAR",
-                  "list": 1,
-                  "total": 1
-                }
-              ],
-              "id": 1,
-              "weapons": [
-                {
-                  "id": 77,
-                  "order": 1
-                },
-                {
-                  "id": 25,
-                  "order": 2
-                },
-                {
-                  "id": 145,
-                  "order": 5
-                },
-                {
-                  "id": 69,
-                  "order": 6
-                },
-                {
-                  "id": 5,
-                  "order": 7
-                }
-              ],
-              "chars": [],
-              "swc": "0",
-              "skills": [],
-              "peripheral": []
-            },
-            {
-              "includes": [],
-              "minis": 1,
-              "points": 14,
-              "equip": [],
-              "name": "THORAKITES",
-              "disabled": false,
-              "orders": [
-                {
-                  "type": "REGULAR",
-                  "list": 1,
-                  "total": 1
-                }
-              ],
-              "id": 2,
-              "weapons": [
-                {
-                  "id": 33,
-                  "order": 1
-                },
-                {
-                  "id": 65,
-                  "order": 2
-                },
-                {
-                  "id": 69,
-                  "order": 3
-                },
-                {
-                  "id": 5,
-                  "order": 4
-                }
-              ],
-              "chars": [],
-              "swc": "0",
-              "skills": [],
-              "peripheral": []
-            },
-            {
-              "includes": [],
-              "minis": 1,
-              "points": 17,
-              "equip": [],
-              "name": "THORAKITES",
-              "disabled": false,
-              "orders": [
-                {
-                  "type": "REGULAR",
-                  "list": 1,
-                  "total": 1
-                }
-              ],
-              "id": 3,
-              "weapons": [
-                {
-                  "id": 77,
-                  "order": 1
-                },
-                {
-                  "id": 88,
-                  "order": 2
-                },
-                {
-                  "id": 69,
-                  "order": 3
-                },
-                {
-                  "id": 5,
-                  "order": 4
-                }
-              ],
-              "chars": [],
-              "swc": "0",
-              "skills": [],
-              "peripheral": []
-            },
-            {
-              "includes": [],
-              "minis": 1,
-              "points": 22,
-              "equip": [],
-              "name": "THORAKITES",
-              "disabled": false,
-              "orders": [
-                {
-                  "type": "REGULAR",
-                  "list": 1,
-                  "total": 1
-                }
-              ],
-              "id": 4,
-              "weapons": [
-                {
-                  "id": 2,
-                  "order": 1
-                },
-                {
-                  "id": 65,
-                  "order": 2
-                },
-                {
-                  "id": 69,
-                  "order": 3
-                },
-                {
-                  "id": 5,
-                  "order": 4
-                }
-              ],
-              "chars": [],
-              "swc": "1.5",
-              "skills": [],
-              "peripheral": []
-            },
-            {
-              "includes": [],
-              "minis": 1,
-              "points": 13,
-              "equip": [],
-              "name": "THORAKITES",
-              "disabled": false,
-              "orders": [
-                {
-                  "type": "REGULAR",
-                  "list": 1,
-                  "total": 1
-                }
-              ],
-              "id": 6,
-              "weapons": [
-                {
-                  "id": 77,
-                  "order": 1
-                },
-                {
-                  "id": 25,
-                  "order": 2
-                },
-                {
-                  "id": 145,
-                  "order": 6
-                },
-                {
-                  "id": 72,
-                  "order": 7
-                },
-                {
-                  "id": 69,
-                  "order": 8
-                },
-                {
-                  "id": 5,
-                  "order": 9
-                }
-              ],
-              "chars": [],
-              "swc": "0",
-              "skills": [
-                {
-                  "id": 59,
-                  "order": 1
-                }
-              ],
-              "peripheral": []
-            },
-            {
-              "includes": [],
-              "minis": 1,
-              "points": 14,
-              "equip": [
-                {
-                  "id": 106,
-                  "order": 1
-                }
-              ],
-              "name": "THORAKITES",
-              "disabled": false,
-              "orders": [
-                {
-                  "type": "REGULAR",
-                  "list": 1,
-                  "total": 1
-                }
-              ],
-              "id": 7,
-              "weapons": [
-                {
-                  "id": 77,
-                  "order": 1
-                },
-                {
-                  "id": 25,
-                  "order": 2
-                },
-                {
-                  "id": 145,
-                  "order": 5
-                },
-                {
-                  "id": 69,
-                  "order": 6
-                },
-                {
-                  "id": 5,
-                  "order": 7
-                }
-              ],
-              "chars": [],
-              "swc": "0",
-              "skills": [
-                {
-                  "id": 64,
-                  "order": 1
-                }
-              ],
-              "peripheral": []
-            },
-            {
-              "includes": [],
-              "minis": 1,
-              "points": 23,
-              "equip": [],
-              "name": "THORAKITES",
-              "disabled": false,
-              "orders": [
-                {
-                  "type": "REGULAR",
-                  "list": 1,
-                  "total": 1
-                }
-              ],
-              "id": 9,
-              "weapons": [
-                {
-                  "id": 30,
-                  "order": 1
-                },
-                {
-                  "id": 65,
-                  "order": 2
-                },
-                {
-                  "id": 69,
-                  "order": 3
-                },
-                {
-                  "id": 5,
-                  "order": 4
-                }
-              ],
-              "chars": [],
-              "swc": "1.5",
-              "skills": [],
-              "peripheral": []
-            },
-            {
-              "includes": [],
-              "minis": 1,
-              "points": 19,
-              "equip": [
-                {
-                  "q": 1,
-                  "id": 100,
-                  "order": 1
-                }
-              ],
-              "name": "THORAKITES",
-              "disabled": false,
-              "orders": [
-                {
-                  "type": "REGULAR",
-                  "list": 1,
-                  "total": 1
-                }
-              ],
-              "id": 12,
-              "weapons": [
-                {
-                  "id": 33,
-                  "order": 1
-                },
-                {
-                  "id": 65,
-                  "order": 2
-                },
-                {
-                  "id": 69,
-                  "order": 3
-                },
-                {
-                  "id": 5,
-                  "order": 4
-                }
-              ],
-              "chars": [],
-              "swc": "0.5",
-              "skills": [
-                {
-                  "q": 1,
-                  "id": 1000,
-                  "order": 1
-                }
-              ],
-              "peripheral": []
-            },
-            {
-              "includes": [],
-              "minis": 1,
-              "points": 16,
-              "equip": [],
-              "name": "THORAKITES",
-              "disabled": false,
-              "orders": [
-                {
-                  "type": "REGULAR",
-                  "list": 1,
-                  "total": 1
-                }
-              ],
-              "id": 13,
-              "weapons": [
-                {
-                  "id": 33,
-                  "order": 1
-                },
-                {
-                  "id": 65,
-                  "order": 2
-                },
-                {
-                  "id": 69,
-                  "order": 3
-                },
-                {
-                  "id": 5,
-                  "order": 4
-                }
-              ],
-              "chars": [],
-              "swc": "0",
-              "skills": [
-                {
-                  "q": 1,
-                  "id": 260,
-                  "order": 1
-                },
-                {
-                  "q": 1,
-                  "id": 189,
-                  "order": 2
-                }
-              ],
-              "peripheral": []
-            }
-          ],
-          "id": 1,
-          "category": 2
-        }
-      ],
-      "options": [],
-      "slug": "thorakitai",
-      "filters": {
-        "categories": [
-          2
-        ],
-        "skills": [
-          59,
-          64,
-          189,
-          260,
-          1000
-        ],
-        "equip": [
-          100,
-          106
-        ],
-        "chars": [
-          3,
-          5,
-          20
-        ],
-        "types": [
-          2
-        ],
-        "weapons": [
-          2,
-          5,
-          25,
-          30,
-          33,
-          65,
-          69,
-          72,
-          77,
-          88,
-          145
-        ],
-        "ammunition": [
-          2,
-          6,
-          10,
-          14,
-          29
-        ]
-      },
-      "factions": [
-        701,
-        702,
-        703
-      ]
-    },
-    {
       "id": 1178,
       "idArmy": 64,
       "canonical": 701,
@@ -5339,7 +4841,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 2
+                  "id": 127
                 }
               ]
             },
@@ -5518,7 +5020,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 2
+                  "id": 127
                 }
               ]
             },
@@ -5695,7 +5197,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 2
+                  "id": 127
                 }
               ]
             },
@@ -5823,7 +5325,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 3
+                  "id": 128
                 }
               ]
             },
@@ -5889,7 +5391,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 3
+                  "id": 128
                 }
               ]
             },
@@ -5954,7 +5456,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 3
+                  "id": 128
                 }
               ]
             }
@@ -6187,6 +5689,504 @@
           14,
           29,
           37
+        ]
+      },
+      "factions": [
+        701,
+        702,
+        703
+      ]
+    },
+    {
+      "id": 600,
+      "idArmy": 20,
+      "canonical": 701,
+      "isc": "Thorakitai",
+      "iscAbbr": null,
+      "name": "THORAKITAI",
+      "profileGroups": [
+        {
+          "id": 1,
+          "category": 2,
+          "isc": "Thorakitai",
+          "notes": null,
+          "profiles": [
+            {
+              "id": 1,
+              "arm": 3,
+              "ava": 6,
+              "bs": 12,
+              "bts": 0,
+              "cc": 16,
+              "chars": [
+                3,
+                5,
+                20
+              ],
+              "equip": [],
+              "logo": "https://assets.corvusbelli.net/army/img/logo/units/thorakitai-1-1.svg",
+              "weapons": [],
+              "includes": [],
+              "move": [
+                10,
+                10
+              ],
+              "ph": 11,
+              "s": 2,
+              "str": false,
+              "type": 2,
+              "w": 1,
+              "wip": 13,
+              "name": "THORAKITAI",
+              "notes": null,
+              "skills": [],
+              "peripheral": []
+            }
+          ],
+          "options": [
+            {
+              "id": 1,
+              "chars": [],
+              "disabled": false,
+              "equip": [],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 12,
+              "swc": "0",
+              "weapons": [
+                {
+                  "id": 77,
+                  "order": 1
+                },
+                {
+                  "id": 25,
+                  "order": 2
+                },
+                {
+                  "id": 145,
+                  "order": 5
+                },
+                {
+                  "id": 69,
+                  "order": 6
+                },
+                {
+                  "id": 5,
+                  "order": 7
+                }
+              ],
+              "name": "THORAKITES",
+              "skills": [],
+              "peripheral": []
+            },
+            {
+              "id": 2,
+              "chars": [],
+              "disabled": false,
+              "equip": [],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 14,
+              "swc": "0",
+              "weapons": [
+                {
+                  "id": 33,
+                  "order": 1
+                },
+                {
+                  "id": 65,
+                  "order": 2
+                },
+                {
+                  "id": 69,
+                  "order": 3
+                },
+                {
+                  "id": 5,
+                  "order": 4
+                }
+              ],
+              "name": "THORAKITES",
+              "skills": [],
+              "peripheral": []
+            },
+            {
+              "id": 3,
+              "chars": [],
+              "disabled": false,
+              "equip": [],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 17,
+              "swc": "0",
+              "weapons": [
+                {
+                  "id": 77,
+                  "order": 1
+                },
+                {
+                  "id": 88,
+                  "order": 2
+                },
+                {
+                  "id": 69,
+                  "order": 3
+                },
+                {
+                  "id": 5,
+                  "order": 4
+                }
+              ],
+              "name": "THORAKITES",
+              "skills": [],
+              "peripheral": []
+            },
+            {
+              "id": 4,
+              "chars": [],
+              "disabled": false,
+              "equip": [],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 22,
+              "swc": "1.5",
+              "weapons": [
+                {
+                  "id": 2,
+                  "order": 1
+                },
+                {
+                  "id": 65,
+                  "order": 2
+                },
+                {
+                  "id": 69,
+                  "order": 3
+                },
+                {
+                  "id": 5,
+                  "order": 4
+                }
+              ],
+              "name": "THORAKITES",
+              "skills": [],
+              "peripheral": []
+            },
+            {
+              "id": 6,
+              "chars": [],
+              "disabled": false,
+              "equip": [],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 13,
+              "swc": "0",
+              "weapons": [
+                {
+                  "id": 77,
+                  "order": 1
+                },
+                {
+                  "id": 25,
+                  "order": 2
+                },
+                {
+                  "id": 145,
+                  "order": 6
+                },
+                {
+                  "id": 72,
+                  "order": 7
+                },
+                {
+                  "id": 69,
+                  "order": 8
+                },
+                {
+                  "id": 5,
+                  "order": 9
+                }
+              ],
+              "name": "THORAKITES",
+              "skills": [
+                {
+                  "id": 59,
+                  "order": 1
+                }
+              ],
+              "peripheral": []
+            },
+            {
+              "id": 7,
+              "chars": [],
+              "disabled": false,
+              "equip": [
+                {
+                  "id": 106,
+                  "order": 1
+                }
+              ],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 14,
+              "swc": "0",
+              "weapons": [
+                {
+                  "id": 77,
+                  "order": 1
+                },
+                {
+                  "id": 25,
+                  "order": 2
+                },
+                {
+                  "id": 145,
+                  "order": 5
+                },
+                {
+                  "id": 69,
+                  "order": 6
+                },
+                {
+                  "id": 5,
+                  "order": 7
+                }
+              ],
+              "name": "THORAKITES",
+              "skills": [
+                {
+                  "id": 64,
+                  "order": 1
+                }
+              ],
+              "peripheral": []
+            },
+            {
+              "id": 9,
+              "chars": [],
+              "disabled": false,
+              "equip": [],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 23,
+              "swc": "1.5",
+              "weapons": [
+                {
+                  "id": 30,
+                  "order": 1
+                },
+                {
+                  "id": 65,
+                  "order": 2
+                },
+                {
+                  "id": 69,
+                  "order": 3
+                },
+                {
+                  "id": 5,
+                  "order": 4
+                }
+              ],
+              "name": "THORAKITES",
+              "skills": [],
+              "peripheral": []
+            },
+            {
+              "id": 12,
+              "chars": [],
+              "disabled": false,
+              "equip": [
+                {
+                  "q": 1,
+                  "id": 100,
+                  "order": 1
+                }
+              ],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 19,
+              "swc": "0.5",
+              "weapons": [
+                {
+                  "id": 33,
+                  "order": 1
+                },
+                {
+                  "id": 65,
+                  "order": 2
+                },
+                {
+                  "id": 69,
+                  "order": 3
+                },
+                {
+                  "id": 5,
+                  "order": 4
+                }
+              ],
+              "name": "THORAKITES",
+              "skills": [
+                {
+                  "q": 1,
+                  "id": 1000,
+                  "order": 1
+                }
+              ],
+              "peripheral": []
+            },
+            {
+              "id": 13,
+              "chars": [],
+              "disabled": false,
+              "equip": [],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 16,
+              "swc": "0",
+              "weapons": [
+                {
+                  "id": 33,
+                  "order": 1
+                },
+                {
+                  "id": 65,
+                  "order": 2
+                },
+                {
+                  "id": 69,
+                  "order": 3
+                },
+                {
+                  "id": 5,
+                  "order": 4
+                }
+              ],
+              "name": "THORAKITES",
+              "skills": [
+                {
+                  "q": 1,
+                  "id": 260,
+                  "order": 1
+                },
+                {
+                  "q": 1,
+                  "id": 189,
+                  "order": 2
+                }
+              ],
+              "peripheral": []
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "slug": "thorakitai",
+      "filters": {
+        "categories": [
+          2
+        ],
+        "skills": [
+          59,
+          64,
+          189,
+          260,
+          1000
+        ],
+        "equip": [
+          100,
+          106
+        ],
+        "chars": [
+          3,
+          5,
+          20
+        ],
+        "types": [
+          2
+        ],
+        "weapons": [
+          2,
+          5,
+          25,
+          30,
+          33,
+          65,
+          69,
+          72,
+          77,
+          88,
+          145
+        ],
+        "ammunition": [
+          2,
+          6,
+          10,
+          14,
+          29
         ]
       },
       "factions": [
@@ -11795,7 +11795,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 4
+                  "id": 129
                 }
               ]
             },
@@ -11850,7 +11850,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 4
+                  "id": 129
                 }
               ]
             },
@@ -11916,7 +11916,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 4
+                  "id": 129
                 }
               ]
             }
@@ -13993,7 +13993,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 5
+                  "id": 130
                 }
               ]
             },
@@ -14048,7 +14048,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 5
+                  "id": 130
                 }
               ]
             },
@@ -14103,7 +14103,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 5
+                  "id": 130
                 }
               ]
             },
@@ -14162,7 +14162,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 5
+                  "id": 130
                 }
               ]
             }
@@ -17545,7 +17545,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 6
+                  "id": 131
                 }
               ]
             },
@@ -17609,7 +17609,7 @@
               ],
               "peripheral": [
                 {
-                  "id": 6,
+                  "id": 131,
                   "q": 2
                 }
               ]
@@ -19078,7 +19078,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 5
+                  "id": 130
                 }
               ]
             },
@@ -19130,7 +19130,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 5
+                  "id": 130
                 }
               ]
             },
@@ -19186,7 +19186,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 5
+                  "id": 130
                 }
               ]
             }
@@ -24854,7 +24854,7 @@
               "skills": [],
               "peripheral": [
                 {
-                  "id": 7
+                  "id": 132
                 }
               ]
             }
@@ -25608,33 +25608,33 @@
   "filters": {
     "peripheral": [
       {
-        "id": 7,
+        "id": 132,
         "name": "BÂTARD",
         "mercs": true
       },
       {
-        "id": 1,
+        "id": 126,
         "name": "DEVABOT CHARYBDIS"
       },
       {
-        "id": 6,
+        "id": 131,
         "name": "JACKBOT",
         "mercs": true
       },
       {
-        "id": 4,
+        "id": 129,
         "name": "KARKATA"
       },
       {
-        "id": 2,
+        "id": 127,
         "name": "KIRANBOT 1"
       },
       {
-        "id": 3,
+        "id": 128,
         "name": "KIRANBOT 2"
       },
       {
-        "id": 5,
+        "id": 130,
         "name": "TURTLEMEK",
         "mercs": true
       }
@@ -27737,21 +27737,6 @@
       "category": 8
     },
     {
-      "id": 600,
-      "isc": "Thorakitai",
-      "idArmy": 20,
-      "name": "THORAKITAI",
-      "slug": "thorakitai",
-      "logo": "https://assets.corvusbelli.net/army/img/logo/units/thorakitai-1-1.svg",
-      "type": 2,
-      "chars": [
-        3,
-        5,
-        20
-      ],
-      "category": 2
-    },
-    {
       "id": 1178,
       "isc": "Arjuna Unit",
       "idArmy": 64,
@@ -27765,6 +27750,21 @@
         20
       ],
       "category": 3
+    },
+    {
+      "id": 600,
+      "isc": "Thorakitai",
+      "idArmy": 20,
+      "name": "THORAKITAI",
+      "slug": "thorakitai",
+      "logo": "https://assets.corvusbelli.net/army/img/logo/units/thorakitai-1-1.svg",
+      "type": 2,
+      "chars": [
+        3,
+        5,
+        20
+      ],
+      "category": 2
     },
     {
       "id": 605,
